@@ -1,0 +1,19 @@
+{
+  "name": "idler-test",
+  "version": "1.0.0",
+  "description": "A simple idle game.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "idle",
+    "game"
+  ],
+  "author": "v.kornienko",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^39.2.6"
+  }
+}
