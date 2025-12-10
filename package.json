@@ -15,5 +15,8 @@
   "license": "MIT",
   "devDependencies": {
     "electron": "^39.2.6"
+  },
+  "dependencies": {
+    "canvas": "^3.2.0"
   }
 }

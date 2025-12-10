@@ -37,6 +37,16 @@
             pointer-events: none; /* Корабль не реагирует на клики */
         }
 
+        #map-layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none; /* Слой карты не реагирует на клики */
+            opacity: 0; /* Сделаем слой полностью прозрачным */
+        }
+
         .sailor {
             position: absolute;
             width: 10px;
@@ -51,6 +61,7 @@
 <body>
     <div id="spaceship-container">
         <img id="spaceship" src="./pic/spaceship.png" alt="Космический корабль">
+        <img id="map-layer" src="./pic/spaceship-gr.png" alt="Карта проходимости">
         <div class="sailor" id="sailor"></div>
     </div>
     <script src="./renderer.js"></script>
